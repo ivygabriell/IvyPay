@@ -1,0 +1,22 @@
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Dependências, builds e testes
+node_modules/
+dist/
+build/
+.next/
+coverage/
+*.log
+
+# Publicação
+.vercel
+.netlify
+
+# Sistema, editor e configurações locais
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
